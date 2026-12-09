@@ -15,4 +15,6 @@ Needs Windows 10 or 11, 64-bit.
 
 Found a bug or have an idea? Open an issue in the **Issues** tab.
 
+The app is free. If you like it: **[❤ Donate with PayPal](https://paypal.me/galanosgr)**
+
 Made by [Gamingbroject](https://gamingbroject.com).
