@@ -14,11 +14,13 @@ including small side screens.
 Pick a layout by its picture, choose its colours and how see-through it is. The frame rate comes from Windows itself:
 nothing is loaded into the game. Works in Borderless or Windowed full screen.
 
-## 47 themes, or your own picture
+## 48 themes, or your own picture
 
-![Four of the themes: earth from space, honeycomb keys, ghost street and light trails](images/themes.jpg)
+![Four of the themes: copper, honeycomb keys, ghost street and light trails](images/themes.jpg)
 
 ## What it does
+
+![The weather page with the official forecast of the country, and the fans page](images/pages.jpg)
 
 - Dashboards you build yourself: gauges, bars, graphs, clock, weather, FPS and the icons of your own programs.
 - Game frame rate without RTSS or HWiNFO. The app never opens the game.
@@ -33,7 +35,7 @@ nothing is loaded into the game. Works in Borderless or Windowed full screen.
 
 The pictures show sample values.
 
-Beta. Needs Windows 10 or 11, 64-bit. The FPS and the ping need administrator rights, and the CPU, motherboard and RAM
+Needs Windows 10 (1809 or later) or 11, 64-bit. The FPS and the ping need administrator rights, and the CPU, motherboard and RAM
 temperatures need the free PawnIO driver: both are optional ticks in the setup. The app is not signed yet, so Windows may
 say "Windows protected your PC".
 
