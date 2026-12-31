@@ -29,9 +29,16 @@ nothing is loaded into the game. Works in Borderless or Windowed full screen.
 - Fan control, optional and off until you turn it on.
 - Media, volume, OBS, Steam and more from one screen.
 - 12 languages.
-- Everything stays on your PC: no accounts, no ads, no tracking. The internet is used only for the weather (Open-Meteo,
-  the airport stations of the US weather service and the World Meteorological Organization), the public holidays of your
-  country (Nager.Date), the calendars you add, and the ping to the server of the game you play.
+- Updates for your programs (through winget) and drivers (from Microsoft or NVIDIA): you choose what is installed.
+- Speed test inside the app, themes that follow Wallpaper Engine.
+- No accounts, no ads, no tracking. The internet is used only for:
+  - the weather (Open-Meteo, MET Norway when it does not answer, the airport stations of the US weather service and the World
+    Meteorological Organization), the public holidays of your country (Nager.Date) and the calendars you add
+  - the ping to the server of the game you play
+  - the Updates page: winget, Windows Update and Microsoft's driver catalogue (asked with the model numbers of your PC's parts),
+    and the driver list of NVIDIA, AMD or Intel
+  - the speed test, only when you press it: Cloudflare, or M-Lab if you choose it. **M-Lab publishes your IP address and the
+    result**; the window says so first.
 
 The pictures show sample values.
 
