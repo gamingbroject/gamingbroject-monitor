@@ -25,8 +25,8 @@ nothing is loaded into the game. Works in Borderless or Windowed full screen.
 - Dashboards you build yourself: gauges, bars, graphs, clock, weather, FPS and the icons of your own programs.
 - Game frame rate without RTSS or HWiNFO. The app never opens the game.
 - Weather with the official forecast of your own country's weather service.
-- Battery of wireless mice, keyboards, headsets and controllers (not every model reports it).
-- Fan control, optional and off until you turn it on.
+- Battery of wireless mice, keyboards, headsets and controllers (not every model reports it); switching one on or off shows within seconds.
+- Fan control, optional and off until you turn it on: calibrate it once and choose Quiet, Balanced, Aggressive, Performance or Manual.
 - Media, volume, OBS, Steam and more from one screen.
 - 12 languages.
 - Updates for your programs (through winget) and drivers (from Microsoft or NVIDIA): you choose what is installed.
